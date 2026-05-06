@@ -143,13 +143,27 @@
 
                           // 2 //
 
-import React from 'react';
-import SignUp from './components/SignUp'
+// import React from 'react';
+// import SignUp from './components/SignUp'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <SignUp />
+//     </div>
+//   );
+// }
+
+// export default App;
+
+///////////////////
+
+import AnimalSlider from './components/AnimalSlider'
 
 const App = () => {
   return (
     <div>
-      <SignUp />
+      <AnimalSlider />
     </div>
   );
 }

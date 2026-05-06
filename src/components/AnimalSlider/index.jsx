@@ -1,5 +1,5 @@
 import { Component } from 'react';
-import styles from './AnimalSlider.module.css'
+import styles from './AnimalSlider.module.sass';
 import defaultImg from './dogPhoto.jpg';
 
 
@@ -16,7 +16,10 @@ import defaultImg from './dogPhoto.jpg';
     }
 
     componentDidMount () {
-        this.id = this.setInterval(() => {fetch('https://dog.ceo/api/breeds/image/random').then(responce => responce.json()).then(data => this.setState({imgSrc: data.message}))},2000)};
+        this.id = setInterval(() => {fetch('https://dog.ceo/api/breeds/image/random').then(responce => responce.json()).then(data => {this.setState({imgSrc: data.message});
+          });
+        },  2000);
+      }
 
         componentWillUnmount () {
             clearInterval(this.id);
